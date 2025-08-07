@@ -1,6 +1,6 @@
 This document outlines the technological foundation and modular composition of the system. The purpose is to provide a clear overview of the stack, its structural conventions, and the architectural vision that guides the development process.
 
-## ⚙️ Technology Stack
+## Technology Stack
 
 The system is architected following a clear separation of concerns, enabling scalability, security, and maintainability across all layers.
 
@@ -21,7 +21,7 @@ The system is architected following a clear separation of concerns, enabling sca
 
 ---
 
-## 📁 Directory Structure (In Progress)
+## Directory Structure (In Progress)
 
 The project adheres to a feature-based folder organization. Each functional unit is isolated, promoting modularity and minimizing coupling.
 

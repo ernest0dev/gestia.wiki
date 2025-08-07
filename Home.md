@@ -4,7 +4,7 @@ This repository serves as a codex for understanding the project’s purpose, com
 
 ## Index of Knowledge
 
-- [🔰 General Introduction](General-Introduction)
+- [🔰 General Introduction](Introduction)
 - [🧠 Philosophy of the Project](Philosophy)
 - [🏗️ Project Structure](Project-Structure)
 - [🔐 User Hierarchy and Access System](User-Hierarchy)

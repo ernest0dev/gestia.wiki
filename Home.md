@@ -1,5 +1,3 @@
-# Wiki of the Strategic Marketing Operations Platform
-
 Welcome, Initiate, to the official wiki of the open-source platform designed to enhance the structure, efficiency, and collaboration within a multi-faceted marketing department.
 
 This repository serves as a codex for understanding the project’s purpose, components, integrations, and how to contribute to the development of a system meant to unify workflows.

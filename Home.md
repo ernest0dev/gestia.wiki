@@ -6,7 +6,7 @@ This repository serves as a codex for understanding the project’s purpose, com
 
 - [🔰 General Introduction](Introduction)
 - [🧠 Philosophy of the Project](Philosophy)
-- [🏗️ Project Structure](Project-Structure)
+- [🏗️ Project Structure](Structure)
 - [🔐 User Hierarchy and Access System](User-Hierarchy)
 - [⚙️ Planned Integrations](Integrations)
 - [🧩 Use Cases by Subdivision](Use-Cases)
